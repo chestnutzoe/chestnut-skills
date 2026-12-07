@@ -17,7 +17,7 @@ It is an independent Skill. Its output can optionally be used by `chestnut-copy`
 
 ## Source Rule
 
-Recommended source: WeChat Official Account historical articles, because many Chinese creators use WeChat as the mother-draft archive.
+Default source: the user’s own supplied writing, pasted text or local files. No WeChat account, API or credentials are required. Only use live WeChat fetching if the user explicitly chooses that optional source. This Skill never uploads or publishes articles.
 
 Also support local writing samples:
 
@@ -96,7 +96,7 @@ Read `references/wechat-api.md` only when endpoint details or WeChat errors matt
 
 ## Produce The Style Guide
 
-After reading `articles.json`, create or refresh:
+After reading the supplied text/files (or normalized `articles.json` when the helper is useful), create or refresh:
 
 ```text
 ${STYLE_ANALYZER_OUTPUT:-./outputs/文风说明.md}
@@ -111,7 +111,7 @@ If `文风说明.md` already exists, load and refresh it instead of starting fro
 > 基于 [N] 篇文章分析
 > 分析时间：YYYY-MM-DD
 > 来源：[published / draft / local]
-> 公众号名称：[如 API 可得；否则写未知]
+> 作者／账号：[用户提供时记录；不要求公众号]
 
 ## 这份个人文风适合什么
 [公众号母稿 / newsletter / 视频脚本母稿 / 小红书文案 / YouTube/B站描述 / caption / launch copy]
