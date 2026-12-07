@@ -1,6 +1,27 @@
 # Chestnut Skills · 栗子工具箱
 
-每个 Skill 都能独立使用，也可以一次下载目前已收录的全部 Skills。
+这是一组给创作者使用的 AI 工作方法：从“我想讲点什么”，到把内容写出来、介绍自己、说明产品，再到处理品牌合作。
+
+把你自己的想法、草稿或参考材料交给支持 Skills 的 AI，它会按对应的方法帮你分析、提问和整理。每个工具可以单独用，不要求先完成一整套课程，也不需要作者的私人资料。
+
+## 你现在想做什么
+
+| 想做的事 | 用哪个 | 可以直接这样问 |
+|---|---|---|
+| 把零散想法写成文案，或改一篇已有稿 | [Copy 文案](https://github.com/chestnutzoe/chestnut-copy-skill) | “这是我的口播稿，帮我看开头和逻辑，保留我的语气。” |
+| 让 AI 先了解自己怎么说话 | [文风分析](https://github.com/chestnutzoe/chestnut-style-analyzer) | “读这几篇我写的文章，整理一份我的文风说明。” |
+| 讲清自己是谁、分享什么 | [一句话定位](https://github.com/chestnutzoe/chestnut-positioning-statement) | “这些是我做过的事，帮我整理一句自然的个人介绍。” |
+| 统一文字和视觉表达 | [品牌表达指南](https://github.com/chestnutzoe/chestnut-brand-guidance) | “这些是我喜欢的封面和照片，帮我整理以后可以沿用的规则。” |
+| 把真实经历写成个人故事 | [个人品牌故事](https://github.com/chestnutzoe/chestnut-brand-story) | “帮我讲清楚，我为什么从原来的工作走到现在这件事。” |
+| 说明自己卖的是什么 | [产品说明书](https://github.com/chestnutzoe/chestnut-product-brief) | “帮我把这项服务整理成一页介绍：给谁、交付什么、多少钱。” |
+| 拆解参考作品，再用自己的素材试一次 | [内容拆解与实践](skills/chestnut-content-analysis/SKILL.md) | “拆一下这条视频的开头和结构，哪些方法适合我的内容？” |
+| 先调研，再决定一个选题怎么讲 | [Topic Gate 选题研究](https://github.com/chestnutzoe/chestnut-topic-gate) | “我想讲这个话题，先看看别人怎样讲，我还能补什么。” |
+| 看懂品牌 Brief，准备合作内容 | [品牌合作](https://github.com/chestnutzoe/chestnut-brand-deal) | “读这份 Brief，列清必须做的事，再看看怎么适合我的账号。” |
+| 看 AI 怎样介绍和推荐自己 | [GEO / AI 搜索诊断](https://github.com/chestnutzoe/chestnut-geo) | “AI 会把我推荐给什么客户？这是我的网站，帮我检查一下。” |
+
+上面是全部公开工具的导航。**下方整包包含本仓库已发布的七个工具**；Topic Gate、品牌合作和 GEO 从各自仓库使用，不在这个整包里。
+
+每个 Skill 都能独立使用，也可以下载目前已收录的整包。
 
 **[下载整套 ZIP](https://github.com/chestnutzoe/chestnut-skills/releases/latest/download/chestnut-skills.zip)**
 
@@ -11,7 +32,7 @@
 | Skill | 用途 | 独立入口与 Star | 单独下载 |
 | --- | --- | --- | --- |
 | [chestnut-content-analysis](https://github.com/chestnutzoe/chestnut-skills/blob/main/skills/chestnut-content-analysis/SKILL.md) | 内容拆解与实践：分析参考或自有作品，用自己的素材做一次实践 | [总仓库入口](https://github.com/chestnutzoe/chestnut-skills/tree/main/skills/chestnut-content-analysis) | [ZIP](https://github.com/chestnutzoe/chestnut-skills/releases/latest/download/chestnut-content-analysis.zip) |
-| [chestnut-copy](https://github.com/chestnutzoe/chestnut-copy-skill/blob/main/SKILL.md) | Chestnut Copy | [独立仓库](https://github.com/chestnutzoe/chestnut-copy-skill) | [ZIP](https://github.com/chestnutzoe/chestnut-copy-skill/releases/latest/download/chestnut-copy.zip) |
+| [chestnut-copy](https://github.com/chestnutzoe/chestnut-copy-skill/blob/main/SKILL.md) | 把想法整理成文案，或检查、修改已有草稿 | [独立仓库](https://github.com/chestnutzoe/chestnut-copy-skill) | [ZIP](https://github.com/chestnutzoe/chestnut-copy-skill/releases/latest/download/chestnut-copy.zip) |
 | [chestnut-positioning-statement](https://github.com/chestnutzoe/chestnut-positioning-statement/blob/main/SKILL.md) | 一句话定位 | [独立仓库](https://github.com/chestnutzoe/chestnut-positioning-statement) | [ZIP](https://github.com/chestnutzoe/chestnut-positioning-statement/releases/latest/download/chestnut-positioning-statement.zip) |
 | [chestnut-brand-guidance](https://github.com/chestnutzoe/chestnut-brand-guidance/blob/main/SKILL.md) | 品牌表达指南 | [独立仓库](https://github.com/chestnutzoe/chestnut-brand-guidance) | [ZIP](https://github.com/chestnutzoe/chestnut-brand-guidance/releases/latest/download/chestnut-brand-guidance.zip) |
 | [chestnut-brand-story](https://github.com/chestnutzoe/chestnut-brand-story/blob/main/SKILL.md) | 个人品牌故事 | [独立仓库](https://github.com/chestnutzoe/chestnut-brand-story) | [ZIP](https://github.com/chestnutzoe/chestnut-brand-story/releases/latest/download/chestnut-brand-story.zip) |

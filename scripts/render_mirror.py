@@ -32,9 +32,27 @@ def render(skill, destination, revision):
     }, ensure_ascii=False, indent=2) + '\n')
     url = 'https://github.com/' + item['repo']
     origin = 'https://github.com/chestnutzoe/chestnut-skills'
+    intro = json.loads((ROOT / 'distribution/introductions.json').read_text())[skill]
+    examples = '\n\n'.join('> ' + example for example in intro['examples'])
     text = f'''# {item['label']}
 
-独立 Skill：`{skill}`。本仓库可以单独下载、提 Issue、点 Star。
+{intro['what']}
+
+{intro['how']}
+
+## 例如，你可以这样问
+
+{examples}
+
+## 最后会得到什么
+
+{intro['result']}
+
+{intro['boundary']}
+
+## 开始使用
+
+这是给支持 Skills 的 AI 工具使用的一套工作方法。下载 ZIP 是文件包，需要交给能读取文件的 AI 或安装到支持 Skills 的工具中使用。
 
 - [读取 Skill](SKILL.md)
 - [下载完整 Skill ZIP]({url}/releases/latest/download/{skill}.zip)
