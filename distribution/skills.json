@@ -30,9 +30,9 @@
     "key_secret": "PUBLISH_CHESTNUT_BRAND_STORY"
   },
   {
-    "skill": "chestnut-product-brief",
-    "label": "产品说明书",
-    "repo": "chestnutzoe/chestnut-product-brief",
+    "skill": "chestnut-product-copy",
+    "label": "Product Copy 产品文案",
+    "repo": "chestnutzoe/chestnut-product-copy",
     "key_secret": "PUBLISH_CHESTNUT_PRODUCT_BRIEF"
   },
   {

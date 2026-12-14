@@ -13,7 +13,7 @@
 | 讲清自己是谁、分享什么 | [一句话定位](https://github.com/chestnutzoe/chestnut-positioning-statement) | “这些是我做过的事，帮我整理一句自然的个人介绍。” |
 | 统一文字和视觉表达 | [品牌表达指南](https://github.com/chestnutzoe/chestnut-brand-guidance) | “这些是我喜欢的封面和照片，帮我整理以后可以沿用的规则。” |
 | 把真实经历写成个人故事 | [个人品牌故事](https://github.com/chestnutzoe/chestnut-brand-story) | “帮我讲清楚，我为什么从原来的工作走到现在这件事。” |
-| 说明自己卖的是什么 | [产品说明书](https://github.com/chestnutzoe/chestnut-product-brief) | “帮我把这项服务整理成一页介绍：给谁、交付什么、多少钱。” |
+| 写产品说明书或销售页 | [Product Copy 产品文案](https://github.com/chestnutzoe/chestnut-product-copy) | “帮我把这项服务整理成一页介绍：给谁、交付什么、多少钱。” |
 | 拆解参考作品，再用自己的素材试一次 | [内容拆解与实践](skills/chestnut-content-analysis/SKILL.md) | “拆一下这条视频的开头和结构，哪些方法适合我的内容？” |
 | 先调研，再决定一个选题怎么讲 | [Topic Gate 选题研究](https://github.com/chestnutzoe/chestnut-topic-gate) | “我想讲这个话题，先看看别人怎样讲，我还能补什么。” |
 | 看懂品牌 Brief，准备合作内容 | [品牌合作](https://github.com/chestnutzoe/chestnut-brand-deal) | “读这份 Brief，列清必须做的事，再看看怎么适合我的账号。” |
@@ -36,7 +36,7 @@
 | [chestnut-positioning-statement](https://github.com/chestnutzoe/chestnut-positioning-statement/blob/main/SKILL.md) | 一句话定位 | [独立仓库](https://github.com/chestnutzoe/chestnut-positioning-statement) | [ZIP](https://github.com/chestnutzoe/chestnut-positioning-statement/releases/latest/download/chestnut-positioning-statement.zip) |
 | [chestnut-brand-guidance](https://github.com/chestnutzoe/chestnut-brand-guidance/blob/main/SKILL.md) | 品牌表达指南 | [独立仓库](https://github.com/chestnutzoe/chestnut-brand-guidance) | [ZIP](https://github.com/chestnutzoe/chestnut-brand-guidance/releases/latest/download/chestnut-brand-guidance.zip) |
 | [chestnut-brand-story](https://github.com/chestnutzoe/chestnut-brand-story/blob/main/SKILL.md) | 个人品牌故事 | [独立仓库](https://github.com/chestnutzoe/chestnut-brand-story) | [ZIP](https://github.com/chestnutzoe/chestnut-brand-story/releases/latest/download/chestnut-brand-story.zip) |
-| [chestnut-product-brief](https://github.com/chestnutzoe/chestnut-product-brief/blob/main/SKILL.md) | 产品说明书 | [独立仓库](https://github.com/chestnutzoe/chestnut-product-brief) | [ZIP](https://github.com/chestnutzoe/chestnut-product-brief/releases/latest/download/chestnut-product-brief.zip) |
+| [chestnut-product-copy](https://github.com/chestnutzoe/chestnut-product-copy/blob/main/SKILL.md) | Product Copy 产品文案 | [独立仓库](https://github.com/chestnutzoe/chestnut-product-copy) | [ZIP](https://github.com/chestnutzoe/chestnut-product-copy/releases/latest/download/chestnut-product-copy.zip) |
 | [chestnut-style-analyzer](https://github.com/chestnutzoe/chestnut-style-analyzer/blob/main/SKILL.md) | 文风分析 | [独立仓库](https://github.com/chestnutzoe/chestnut-style-analyzer) | [ZIP](https://github.com/chestnutzoe/chestnut-style-analyzer/releases/latest/download/chestnut-style-analyzer.zip) |
 
 ## 怎么用
