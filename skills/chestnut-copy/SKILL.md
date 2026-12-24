@@ -5,6 +5,7 @@ description: >-
   Resolve consequential ambiguity one decision at a time before drafting;
   confirm audience and outline, preserve the creator's voice and latest draft,
   and repair local problems without restarting the whole workflow.
+  Prefer chestnut-product-copy for sales pages when installed. Otherwise use the sales fallback.
   Also use for cover/title/opening alignment and pre-publish retention review.
 ---
 
@@ -13,6 +14,8 @@ description: >-
 把创作者的想法变成观众愿意看的内容。提供推进与判断方法，使用当前用户自己的声音、事实与作品，不模仿 Skill 作者。可独立运行，不要求私人资料库或其他 Skill。
 
 ## 从当前任务进入
+
+先看交付物。产品口播、视频、社交帖在这里写。销售页、商品详情页和购买引导优先交给 chestnut-product-copy。仅安装本 Skill 时，直接写清产品、适用人群、付费后能得到的改变、真实证据、成本限制和购买后第一步，销售页写完即停，跳过后续脚本流程。两种交付物分别写，核对价格与承诺一致。
 
 先读用户输入、当前母稿与已有决定，判断是新选题、续写、全文诊断、局部修改还是校对。本人最新稿优先，用户删除或改过的内容不从旧 AI 稿中补回。
 
